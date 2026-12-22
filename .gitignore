@@ -1,0 +1,31 @@
+# Environment variables and passwords
+.env
+.env.*
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Exclude raw datasets to avoid duplicate uploads
+data/raw/*
+
+# Keep raw weather data for raw-versus-processed validation
+!data/raw/weather_2025.json
+
+# Exclude processed datasets exceeding GitHub's 100 MB file limit
+data/processed/car_data_2025.json
+data/processed/intervals_2025.json
