@@ -289,3 +289,18 @@ Generated reports include:
 **Project:** F1 Pit Wall Analytics
 **Domain:** Formula 1 | Data Analytics | Motorsport Analytics
 **Technologies:** Python, MySQL, SQL, Pandas, Plotly and Streamlit
+
+### Dataset Availability
+
+To keep the GitHub repository within file-size limits, some large source datasets are excluded from version control.
+
+The following files are not included:
+
+- `data/raw/car_data_2025.json`
+- `data/raw/intervals_2025.json`
+- `data/processed/car_data_2025.json`
+- `data/processed/intervals_2025.json`
+
+The processed datasets and analytical reports included in this repository support the available dashboard and analysis. The excluded source files are required for certain full data extraction, processing, validation, and database re-import workflows.
+
+These files can be obtained separately from the OpenF1 API: https://openf1.org/
