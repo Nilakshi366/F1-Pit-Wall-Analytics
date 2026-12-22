@@ -10,6 +10,12 @@ The project collects, processes, validates, stores, and analyzes motorsport data
 
 An interactive Streamlit dashboard presents the analytical results through visualizations, KPIs, and driver-level filtering.
 
+## Dashboard Preview
+
+The F1 Pit Wall Analytics dashboard provides interactive insights into the 2025 Formula 1 season, including driver performance, lap times, pit stops, tyre strategies, and telemetry.
+
+![F1 Pit Wall Analytics Dashboard](reports/images/dashboard_overview.png)
+
 ## Project Objectives
 
 - Analyze Formula 1 driver and race performance.
