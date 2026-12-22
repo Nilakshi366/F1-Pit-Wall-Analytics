@@ -166,7 +166,7 @@ F1_Pit_Wall_Analytics/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Nilakshi366/F1-Pit-Wall-Analytics.git
 cd F1_Pit_Wall_Analytics
 ```
 
